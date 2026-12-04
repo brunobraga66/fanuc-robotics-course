@@ -1,0 +1,8 @@
+PROGRAM ReviewExample
+VAR
+  parts, defects, goodParts : INTEGER
+BEGIN
+  parts = 80
+  defects = 5
+  goodParts = parts - defects
+END ReviewExample

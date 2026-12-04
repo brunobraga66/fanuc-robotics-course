@@ -1,0 +1,6 @@
+OFFLINE TP INSTRUCTION SKETCH - not a loadable LS/TP file
+R[1:PARTS]=80
+R[2:DEFECTS]=5
+R[3:GOOD]=R[1:PARTS]-R[2:DEFECTS]
+
+Register numbers are fictional and must never be assumed free on a controller.
